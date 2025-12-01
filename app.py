@@ -31,5 +31,3 @@ def send():
 @app.route("/")
 def home():
     return "OK"
-
-app.run(port=8000)
