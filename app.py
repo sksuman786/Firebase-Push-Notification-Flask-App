@@ -5,7 +5,7 @@ from firebase_admin import credentials, messaging
 app = Flask(__name__)
 
 # Load key from file
-cred = credentials.Certificate("service_json.json")
+cred = credentials.Certificate("/etc/secrets/service_json.json")
 firebase_admin.initialize_app(cred)
 
 @app.route("/send", methods=["POST"])
